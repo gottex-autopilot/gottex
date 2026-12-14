@@ -1,0 +1,1 @@
+{"description":"Stock autopilot on Robinhood Chain: DCA and limit orders for canonical stock tokens, paid in USDG.","devDependencies":{"solc":"^0.8.26"},"license":"MIT","name":"gottex","private":true,"scripts":{"compile":"node compile.js","test":"forge test"},"version":"0.1.0"}
